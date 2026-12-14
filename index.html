@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L08 Convenience Stores｜英文單字音檔</title>
+<style>
+body{margin:0;font-family:-apple-system,"Noto Sans TC",sans-serif;background:#fff7f9;color:#333}
+header{background:linear-gradient(135deg,#ffb7c5,#ffd9a0);padding:30px 20px;text-align:center}
+h1{margin:0 0 6px;font-size:1.5rem} header p{margin:0;color:#6b4a3a}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+h2{font-size:1.1rem;margin:28px 0 12px;padding-left:10px;border-left:5px solid #ff8fab}
+.card{background:#fff;border:1px solid #f3d9de;border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.word{font-size:1.15rem;font-weight:700;margin-bottom:8px}
+.num{display:inline-block;background:#ff8fab;color:#fff;border-radius:999px;min-width:2em;text-align:center;padding:0 .45em;margin-right:.5em;font-size:.85rem}
+audio{width:100%}
+</style>
+</head>
+<body>
+<header><h1>🌸 L08 Convenience Stores</h1><p>英文單字音檔｜點播放，跟著唸三次</p></header>
+<main id="list"></main>
+<script>
+const groups=[
+["Words for Production",[
+["familiar","01-familiar.mp3"],["urge","02-urge.mp3"],["strategy","03-strategy.mp3"],
+["visible","04-visible.mp3"],["purchase","05-purchase.mp3"],["profitable","06-profitable.mp3"],
+["similarly","07-similarly.mp3"],["aim","08-aim.mp3"],["impulse","09-impulse.mp3"],
+["display","10-display.mp3"],["offer","11-offer.mp3"],["customer","12-customer.mp3"],
+["advantage","13-advantage.mp3"],["eventually","14-eventually.mp3"],["trap","15-trap.mp3"],
+["aware","16-aware.mp3"],["clever","17-clever.mp3"]]],
+["Idioms and Phrases",[
+["be likely to","18-be-likely-to.mp3"],["within (...) reach","19-within-reach.mp3"],
+["line up","20-line-up.mp3"],["take advantage of","21-take-advantage-of.mp3"],
+["set up","22-set-up.mp3"],["start off","23-start-off.mp3"]]],
+["Words for Recognition",[
+["invitingly","24-invitingly.mp3"],["goody","25-goody.mp3"],["eye level","26-eye-level.mp3"],
+["eye-catching","27-eye-catching.mp3"],["cash register","28-cash-register.mp3"],
+["seating","29-seating.mp3"],["beverage","30-beverage.mp3"]]]
+];
+let n=0,html="";
+for(const [title,words] of groups){
+  html+="<h2>"+title+"</h2>";
+  for(const [word,file] of words){
+    n++;
+    html+='<div class="card"><div class="word"><span class="num">'+String(n).padStart(2,"0")+'</span>'+word+'</div><audio controls preload="none" src="'+file+'"></audio></div>';
+  }
+}
+document.getElementById("list").innerHTML=html;
+</script>
+</body>
+</html>
